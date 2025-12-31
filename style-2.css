@@ -249,4 +249,344 @@ ul li span:hover {
     cursor: pointer;
 }
 
+ /* html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+}
 
+body {
+    background-image: url("images/krishna-4.png");
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+
+     display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.center-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px; 
+}
+
+button {
+    background: rgba(255, 255, 255, 0.15);
+    border: 2px solid rgba(255, 255, 255, 0.6);
+    color: white;
+    padding: 14px 32px;
+    font-size: 18px;
+    border-radius: 30px;
+}
+
+p {
+    color: white;
+    font-size: 18px;
+    text-align: center;
+    margin: 0;
+    text-shadow: 1px 1px 4px black;
+}
+#krishna {
+    color: white;
+    font-size: 48px;
+    text-align: center;
+    margin: 0;
+    text-shadow: 1px 1px 4px black;
+}
+ .row{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #edeef0;
+    border-radius: 30px;
+    padding-left: 20px;
+}
+input{
+    flex:1;
+    border:none;
+    outline:none;
+    background:transparent;
+
+}
+.btn-row{
+    border:none;
+    outline:none;
+    padding:16px 50px;
+    background: rgb(77, 157, 228);
+    color:#fff;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius:40px; 
+}
+.btn-row:hover{
+    background-color: rgb(105, 171, 218);
+}
+#list-container{
+    color: #fff;
+}
+ul li {
+    list-style: none;
+    font-size: 17px;
+    padding:12px 8px 12px 50px;
+    user-select: none;
+    cursor: pointer;
+}
+ul li::before{
+    content: '';
+    position:absolute;
+    height: 28px;
+    width: 28px;
+    border-radius: 50%;
+    background-image: url(images/circle.jpg);
+    background-size: cover;
+    background-position: center; 
+}
+ul li.checked{
+    color:#555;
+    text-decoration: line-through;
+}
+ul li.checked{
+    background-image: url(images/checked.png);
+} */
+
+
+
+/* ---------- RESET ---------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* ---------- BODY ---------- */
+html, body {
+    width: 100%;
+    height: 100%;
+}
+
+body {
+    background-image: url("images/krishna-4.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+
+    backdrop-filter: blur(2px);
+}
+
+/* ---------- CENTER BOX (CHANT COUNTER) ---------- */
+.center-box {
+    background: rgba(0, 0, 0, 0.45);
+    padding: 25px 40px;
+    border-radius: 16px;
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.center-box button {
+    background: rgba(255, 255, 255, 0.15);
+    border: 2px solid rgba(255, 255, 255, 0.6);
+    color: white;
+    padding: 14px 36px;
+    font-size: 18px;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+.center-box button:hover {
+    background: rgba(255, 255, 255, 0.25);
+}
+
+/* ---------- TEXT ---------- */
+p {
+    color: white;
+    font-size: 18px;
+    line-height: 1.4;
+    text-shadow: 1px 1px 4px black;
+}
+
+#krishna {
+    font-size: 48px;
+    font-weight: bold;
+}
+
+/* ---------- INPUT ROW ---------- */
+.row {
+    width: 420px;
+    display: flex;
+    align-items: center;
+    background: #f1f1f1;
+    border-radius: 30px;
+    padding-left: 18px;
+}
+
+/* ---------- INPUT ---------- */
+input {
+    flex: 1;
+    border: none;
+    outline: none;
+    background: transparent;
+    padding: 12px;
+    font-size: 16px;
+}
+
+/* ---------- ADD BUTTON ---------- */
+.btn-row {
+    border: none;
+    outline: none;
+    padding: 14px 38px;
+    background: rgb(77, 157, 228);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 30px;
+}
+
+.btn-row:hover {
+    background-color: rgb(105, 171, 218);
+}
+
+/* ---------- TASK LIST ---------- */
+#list-container {
+    width: 420px;
+    margin-top: 10px;
+}
+
+/* ---------- TASK ITEM ---------- */
+ul li {
+    list-style: none;
+    font-size: 17px;
+    padding: 14px 40px 14px 55px;
+    margin-bottom: 10px;
+    color: white;
+
+    background: rgba(0, 0, 0, 0.45);
+    border-radius: 12px;
+    cursor: pointer;
+    position: relative;
+}
+
+/* ---------- CIRCLE ICON ---------- */
+ul li::before {
+    content: '';
+    position: absolute;
+    height: 22px;
+    width: 22px;
+    border-radius: 50%;
+    border: 2px solid white;
+    left: 18px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+/* ---------- CHECKED TASK ---------- */
+ul li.checked {
+    color: #cfcfcf;
+    text-decoration: line-through;
+}
+
+/* ---------- DELETE (×) ---------- */
+ul li span {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 22px;
+    color: #ff6b6b;
+    cursor: pointer;
+}
+
+ul li span:hover {
+    color: red;
+}
+
+
+
+
+/* .row{
+    display:flex;
+    align-items:center;
+    background:#edeef0;
+    border-radius:30px;
+    padding-left:20px;
+    margin-bottom:25px;
+}
+
+input{
+    flex:1;
+    border:none;
+    outline:none;
+    background:transparent;
+    padding:10px;
+    font-size:16px;
+}
+
+.btn-row{
+    border:none;
+    outline:none;
+    padding:14px 35px;
+    background:rgb(77, 157, 228);
+    color:#fff;
+    font-size:16px;
+    cursor:pointer;
+    border-radius:40px;
+}
+
+.btn-row:hover{
+    background-color:rgb(105, 171, 218);
+}
+
+ul li{
+    list-style:none;
+    font-size:17px;
+    padding:12px 8px 12px 50px;
+    color:#fff;
+    cursor:pointer;
+    position:relative;
+}
+
+ul li::before{
+    content:'';
+    position:absolute;
+    height:22px;
+    width:22px;
+    border-radius:50%;
+    border:2px solid #fff;
+    left:10px;
+    top:12px;
+}
+
+ul li.checked{
+    color:#aaa;
+    text-decoration:line-through;
+}
+
+ul li.checked::before{
+    background:#4d9de4;
+    border-color:#4d9de4;
+}
+
+ul li span{
+    position:absolute;
+    right:10px;
+    top:8px;
+    font-size:22px;
+    color:#ff4d4d;
+}
+
+ul li span:hover{
+    color:#ff0000;
+} */
