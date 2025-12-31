@@ -1,0 +1,252 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+
+/* ---------- RESET ---------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* ---------- BODY ---------- */
+html, body {
+    width: 100%;
+    height: 100%;
+}
+
+body {
+    background-image: url("images/krishna-4.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    min-height: 100vh;
+    color: #fff;
+    padding: 30px;
+
+}
+
+.main-layout {
+    display: flex;
+    gap: 40px;
+    align-items: stretch;
+    justify-content: center;
+}
+
+
+/* ---------- CENTER BOX (CHANT COUNTER) ---------- */
+
+.center-box,
+.quote-box {
+    background: rgba(0, 0, 0, 0.45);
+    padding: 25px 35px;
+    border-radius: 16px;
+    text-align: center;
+    width: 320px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+
+    backdrop-filter: blur(6px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+
+.center-box button {
+    background: rgba(255, 255, 255, 0.15);
+    border: 2px solid rgba(255, 255, 255, 0.6);
+    color: white;
+    padding: 14px 36px;
+    font-size: 18px;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+.center-box button:hover {
+    background: rgba(255, 255, 255, 0.25);
+}
+
+/* ---------- TEXT ---------- */
+p {
+    color: white;
+    font-size: 18px;
+    line-height: 1.4;
+    text-shadow: 1px 1px 4px black;
+}
+
+#krishna {
+    font-size: 48px;
+    font-weight: bold;
+}
+
+/* ---------- INPUT ROW ---------- */
+.row {
+    width: 420px;
+    display: flex;
+    align-items: center;
+    background: #f1f1f1;
+    border-radius: 30px;
+    padding-left: 18px;
+}
+
+/* ---------- INPUT ---------- */
+input {
+    flex: 1;
+    border: none;
+    outline: none;
+    background: transparent;
+    padding: 12px;
+    font-size: 16px;
+}
+
+/* ---------- ADD BUTTON ---------- */
+.btn-row {
+    border: none;
+    outline: none;
+    padding: 14px 38px;
+    background: rgb(77, 157, 228);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 30px;
+}
+
+.btn-row:hover {
+    background-color: rgb(105, 171, 218);
+}
+
+/* ---------- TASK LIST ---------- */
+#list-container {
+    width: 420px;
+    margin-top: 10px;
+}
+
+/* ---------- TASK ITEM ---------- */
+ul li {
+    list-style: none;
+    font-size: 17px;
+    padding: 14px 40px 14px 55px;
+    margin-bottom: 10px;
+    color: white;
+
+    background: rgba(0, 0, 0, 0.45);
+    border-radius: 12px;
+    cursor: pointer;
+    position: relative;
+}
+
+/* ---------- CIRCLE ICON ---------- */
+ul li::before {
+    content: '';
+    position: absolute;
+    height: 22px;
+    width: 22px;
+    border-radius: 50%;
+    border: 2px solid white;
+    left: 18px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+/* ---------- CHECKED TASK ---------- */
+ul li.checked {
+    color: #cfcfcf;
+    text-decoration: line-through;
+}
+
+/* ---------- DELETE (×) ---------- */
+ul li span {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 22px;
+    color: #ff6b6b;
+    cursor: pointer;
+}
+
+ul li span:hover {
+    color: red;
+}
+
+.quote-box{
+    font-family: "Roboto", sans-serif;
+    width: 300px;
+    padding:30px;
+    border-radius: 10px;
+    text-align: center;
+
+}
+.quote-box h2,
+.quote-box blockquote,
+.quote-box span {
+    color: white;
+}
+
+.quote-box h2{
+    font-size:32px;
+    margin-bottom: 40px;
+    position: relative;
+}
+.quote-box h2::after{
+    content:'';
+    width:75px;
+    height: 3px;
+    border-radius:3px;
+    background: rgb(240, 240, 241);
+    position:absolute;
+    bottom:-10px;
+    left:123px;
+    transform: translateX(-50%)
+}
+.quote-box blockquote{
+    font-size: 26px;
+    min-height: 110px;
+}
+.quote-box blockquote::before, .quote-box blockquote::after{
+    content: ' " ';
+}
+.quote-box span{
+    display: block;
+    margin-top: 10px;
+    float: right;
+    position: relative;
+}
+.quote-box span::before{
+    content:'';
+    width: 20px;
+    height: 2px;
+    background: rgb(233, 235, 237);
+    position:absolute;
+    top:50%;
+    left: 150px;
+}
+.quote-box div{
+    width: 100%;
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+}
+.quote-box button{
+    background: rgb(23,124,229);
+    color: #cfcfcf;
+    border-radius: 25px;
+    border: 1px solid rgb(23,124,229);
+    width: 150px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 5px;
+    cursor: pointer;
+}
+
+
