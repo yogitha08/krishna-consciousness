@@ -33,6 +33,69 @@ body {
 
 }
 
+/* Menu Button */
+.menu-btn {
+    font-size: 28px;
+    cursor: pointer;
+    padding: 15px;
+    position: fixed;
+    top: 10px;
+    left: 10px;
+    z-index: 1001;
+}
+
+/* Sidebar */
+nav {
+    position: fixed;
+    top: 0;
+    left: -220px;          /* Hidden initially */
+    width: 220px;
+    height: 100vh;
+    background-color: #1f2937;
+    transition: left 0.3s ease;
+    padding-top: 60px;
+    z-index: 1000;
+}
+
+/* Show sidebar */
+nav.active {
+    left: 0;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav ul li {
+    padding: 15px 20px;
+    color: white;
+    cursor: pointer;
+}
+
+nav ul li:hover {
+    background-color: #374151;
+}
+
+/* Main content */
+main {
+    padding: 20px;
+}
+#sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+#sidebar ul li {
+  padding: 12px 16px;
+}
+
+
+
+
+
 .main-layout {
     display: flex;
     gap: 40px;
@@ -176,6 +239,24 @@ ul li span {
 ul li span:hover {
     color: red;
 }
+/* Remove todo circles ONLY from sidebar */
+#sidebar ul li::before {
+    content: none !important;
+}
+
+/* Sidebar links styling */
+#sidebar ul li a {
+    color: white;
+    text-decoration: none;
+    display: block;
+    width: 100%;
+}
+
+/* Hover effect */
+#sidebar ul li:hover {
+    background-color: #374151;
+}
+
 
 .quote-box{
     font-family: "Roboto", sans-serif;
@@ -249,109 +330,7 @@ ul li span:hover {
     cursor: pointer;
 }
 
- /* html, body {
-    margin: 0;
-    padding: 0;
-    width: 100%;
-    height: 100%;
-}
-
-body {
-    background-image: url("images/krishna-4.png");
-    background-repeat: no-repeat;
-    background-position: center center;
-    background-size: cover;
-
-     display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-.center-box {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 12px; 
-}
-
-button {
-    background: rgba(255, 255, 255, 0.15);
-    border: 2px solid rgba(255, 255, 255, 0.6);
-    color: white;
-    padding: 14px 32px;
-    font-size: 18px;
-    border-radius: 30px;
-}
-
-p {
-    color: white;
-    font-size: 18px;
-    text-align: center;
-    margin: 0;
-    text-shadow: 1px 1px 4px black;
-}
-#krishna {
-    color: white;
-    font-size: 48px;
-    text-align: center;
-    margin: 0;
-    text-shadow: 1px 1px 4px black;
-}
- .row{
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    background: #edeef0;
-    border-radius: 30px;
-    padding-left: 20px;
-}
-input{
-    flex:1;
-    border:none;
-    outline:none;
-    background:transparent;
-
-}
-.btn-row{
-    border:none;
-    outline:none;
-    padding:16px 50px;
-    background: rgb(77, 157, 228);
-    color:#fff;
-    font-size: 16px;
-    cursor: pointer;
-    border-radius:40px; 
-}
-.btn-row:hover{
-    background-color: rgb(105, 171, 218);
-}
-#list-container{
-    color: #fff;
-}
-ul li {
-    list-style: none;
-    font-size: 17px;
-    padding:12px 8px 12px 50px;
-    user-select: none;
-    cursor: pointer;
-}
-ul li::before{
-    content: '';
-    position:absolute;
-    height: 28px;
-    width: 28px;
-    border-radius: 50%;
-    background-image: url(images/circle.jpg);
-    background-size: cover;
-    background-position: center; 
-}
-ul li.checked{
-    color:#555;
-    text-decoration: line-through;
-}
-ul li.checked{
-    background-image: url(images/checked.png);
-} */
+ 
 
 
 
@@ -514,79 +493,3 @@ ul li span:hover {
 }
 
 
-
-
-/* .row{
-    display:flex;
-    align-items:center;
-    background:#edeef0;
-    border-radius:30px;
-    padding-left:20px;
-    margin-bottom:25px;
-}
-
-input{
-    flex:1;
-    border:none;
-    outline:none;
-    background:transparent;
-    padding:10px;
-    font-size:16px;
-}
-
-.btn-row{
-    border:none;
-    outline:none;
-    padding:14px 35px;
-    background:rgb(77, 157, 228);
-    color:#fff;
-    font-size:16px;
-    cursor:pointer;
-    border-radius:40px;
-}
-
-.btn-row:hover{
-    background-color:rgb(105, 171, 218);
-}
-
-ul li{
-    list-style:none;
-    font-size:17px;
-    padding:12px 8px 12px 50px;
-    color:#fff;
-    cursor:pointer;
-    position:relative;
-}
-
-ul li::before{
-    content:'';
-    position:absolute;
-    height:22px;
-    width:22px;
-    border-radius:50%;
-    border:2px solid #fff;
-    left:10px;
-    top:12px;
-}
-
-ul li.checked{
-    color:#aaa;
-    text-decoration:line-through;
-}
-
-ul li.checked::before{
-    background:#4d9de4;
-    border-color:#4d9de4;
-}
-
-ul li span{
-    position:absolute;
-    right:10px;
-    top:8px;
-    font-size:22px;
-    color:#ff4d4d;
-}
-
-ul li span:hover{
-    color:#ff0000;
-} */

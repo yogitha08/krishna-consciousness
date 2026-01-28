@@ -1,6 +1,13 @@
 const quote = document.getElementById("quote");
 const author = document.getElementById("author");
+const menuBtn = document.getElementById("hidden-menu");
+const sidebar = document.getElementById("sidebar");
 const api_url = "https://corsproxy.io/?https://api.quotable.io/random";
+
+menuBtn.addEventListener("click", function () {
+    sidebar.classList.toggle("active");
+});
+
 
 async function getquote() {
     try {
