@@ -4,28 +4,40 @@ const menuBtn = document.getElementById("hidden-menu");
 const sidebar = document.getElementById("sidebar");
 const api_url = "https://corsproxy.io/?https://api.quotable.io/random";
 
+
+function showSection(sectionId) {
+    const sections = document.querySelectorAll('.content-section');
+
+    sections.forEach(section => {
+        section.classList.remove('active');
+    });
+
+    document.getElementById(sectionId).classList.add('active');
+}
+
+
 menuBtn.addEventListener("click", function () {
     sidebar.classList.toggle("active");
 });
 
 
-async function getquote() {
-    try {
-        const response = await fetch(
-          "https://corsproxy.io/?https://api.quotable.io/random"
-        );
-        const data = await response.json();
 
-        quote.innerText = data.content;
-        author.innerText = "- " + data.author;
-    } catch (error) {
-        quote.innerText = "Quote could not be loaded";
-        author.innerText = "author";
-        console.error(error);
-    }
+
+async function getquote() {
+  try {
+    const response = await fetch(
+      "https://shloka.onrender.com/api/v1/sanskrit/slogan/random"
+    );
+
+    const data = await response.json();
+   
+    quote.innerHTML = data.shloka;
+    author.innerHTML = `– Bhagavad Gita ${data.chapter}:${data.verse}`;
+  } catch (error) {
+    console.error(error);
+  }
 }
 
-getquote();
 
 
 
@@ -75,5 +87,7 @@ function saveData(){
 function showTask(){
     listContainer.innerHTML = localStorage.getItem("data");
 }
+
+
 showTask();
 

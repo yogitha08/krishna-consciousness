@@ -78,6 +78,17 @@ nav ul li:hover {
     background-color: #374151;
 }
 
+
+.content-section {
+    display: none;
+}
+
+.content-section.active {
+    display: block;
+}
+
+
+
 /* Main content */
 main {
     padding: 20px;

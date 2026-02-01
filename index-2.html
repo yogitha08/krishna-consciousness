@@ -1,34 +1,52 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Krishna</title>
-   <link rel="stylesheet" href="style-2.css">
+    <link rel="stylesheet" href="style-2.css">
 </head>
 <body>
 
+<!-- Menu Button -->
+<div class="menu-btn" id="hidden-menu">☰</div>
 
-    <div class="menu-btn" id="hidden-menu">☰</div>
-     <nav id="sidebar">
-        <ul>
-           <li><a href="#todo">Todo Bakti</a></li>
-           <li><a href="#daily">Daily Chant</a></li>
-           <li><a href="#streak">Streak Tracker</a></li>
-           <li><a href="#history">Chant History</a></li>
-           <li><a href="#reminders">Reminders</a></li>
-           <li><a href="#meditation">Meditation</a></li>
+<!-- Sidebar -->
+<nav id="sidebar">
+    <ul>
+        <li><a href="#" onclick="showSection('Todo')">Todo Bakti</a></li>
+        <li><a href="#" onclick="showSection('Chant')">Daily Chant</a></li>
+        <li><a href="#" onclick="showSection('Quote')">Quote</a></li>
+        <li><a href="#" onclick="showSection('streak')">Streak Tracker</a></li>
+    </ul>
+</nav>
 
-            
-        </ul>
-    </nav>
-   
-    <div class="main-layout">
+<!-- ================= SECTIONS ================= -->
+
+<!-- TODO (Default) -->
+<section id="Todo" class="content-section active">
+    <div class="row">
+        <input type="text" id="input-box" placeholder="add your bakthi journey">
+        <button class="btn-row" id="btn1">Add</button>
+    </div>
+    <ul id="list-container"></ul>
+</section>
+
+<!-- CHANT -->
+<section id="Chant" class="content-section">
     <div class="center-box">
         <button id="count">Chant</button>
-        <p id="japam">Hare Krishna Hare Krishna <br> Hare Rama Hare Rama</p>
+        <p id="japam">
+            Hare Krishna Hare Krishna <br>
+            Hare Rama Hare Rama
+        </p>
         <p id="krishna"></p>
     </div>
+</section>
+
+<!-- QUOTE -->
+<section id="Quote" class="content-section">
     <div class="quote-box">
         <h2>Quote of the day</h2>
         <blockquote id="quote">loading</blockquote>
@@ -38,21 +56,15 @@
             <button>Share</button>
         </div>
     </div>
-</div>
-<div class="row">
-    <input type="text" id="input-box" placeholder="add your bakthi journey">
-    <button class="btn-row" id="btn1">Add</button>
-</div>
-<ul id="list-container"></ul>
+</section>
+
+<!-- STREAK -->
+<section id="streak" class="content-section">
+    <h2>Streak Tracker</h2>
+    <p>Coming soon 🙏</p>
+</section>
 
 
-
-
-
-    <script src="krish-2.js"></script>
-
-
-
-   
+<script src="krish-2.js"></script>
 </body>
 </html>
